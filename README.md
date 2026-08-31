@@ -1,3 +1,5 @@
+
+
 # Finding unique stack traces in GDB
 
 When debugging multi-threaded applications, it's easy to get lost in a forest
@@ -78,7 +80,7 @@ There are other options; run `uniq-stacks --help` for more details.
 You have two options:
 
  1. Copy `uniq-stacks.py` and `lib` into GDB's data directory (see `show
-    data-directory`) in `${data-directory}/python/gdb/command`
+    data-directory`) in `${data-directory}/python`
 
  2. Source the script on startup like `source ${path}/uniq-stacks.py`
 
@@ -93,4 +95,3 @@ Licensed under the MIT License.
 Inspired by the
 [uniqstack](https://msdn.microsoft.com/en-us/library/windows/hardware/ff565548(v=vs.85).aspx)
 command in WinDbg.
-
